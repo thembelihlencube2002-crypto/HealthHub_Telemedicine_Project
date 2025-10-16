@@ -1,0 +1,10 @@
+WBS / Deliverable	Work Item	Project Manager (PM)	Developer (DEV)	UI/UX Designer (UI)	Database Admin (DBA)	Quality Assurance (QA)	Marketing Lead (MKT)
+1.0 Project Initiation	Project charter & kickoff	A	I	I	I	C	I
+2.0 Requirements Gathering	User interviews & documentation	A	C	C	C	I	I
+3.0 System Design	Architecture & flow diagrams	C	A	R	C	I	I
+4.0 Development	Backend & API implementation	I	R	C	A	I	I
+5.0 Frontend & UI	UI screens & frontend coding	I	C	R	I	C	I
+6.0 Database & Storage	DB schema & data migration	I	I	I	R	C	I
+7.0 Testing & QA	System & integration testing	C	C	C	C	A	I
+8.0 Deployment & Launch	Deploy, monitoring, and launch	I	I	I	I	C	A
+9.0 Marketing & Outreach	Campaign, materials, and ads	I	I	C	I	I	A
